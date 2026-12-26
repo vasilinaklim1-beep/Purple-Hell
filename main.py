@@ -39,7 +39,8 @@ async def start(
         return
 
     await message.reply_text(
-        "Анон Purple Hell\n\n"
+        "Отправьте своё сообщение, и мы постараемся ответить в ближайшее время.\n\n"
+        "Это полностью анонимно.\n\n"
         "<blockquote><i>Создано на платформе @AnonCreatorBot</i></blockquote>",
         parse_mode="HTML"
     )
