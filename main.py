@@ -40,7 +40,7 @@ async def start(
 
     await message.reply_text(
         "Анон Purple Hell\n\n"
-        "<blockquote><i>Создано с помощью @ReFatherBot</i></blockquote>",
+        "<blockquote><i>Создано на платформе @AnonCreatorBot</i></blockquote>",
         parse_mode="HTML"
     )
 
